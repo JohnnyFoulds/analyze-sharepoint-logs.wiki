@@ -1,0 +1,1 @@
+This page describe the initial configuration of IntelliJ IDEA that will be used for developing the solution.
